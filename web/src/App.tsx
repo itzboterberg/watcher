@@ -5,6 +5,7 @@ import Sidebar from "@/components/navigation/Sidebar";
 
 import { isDesktop, isMobile } from "react-device-detect";
 import Statusbar from "./components/Statusbar";
+import BrandingApplier from "@/components/BrandingApplier";
 import Bottombar from "./components/navigation/Bottombar";
 import { Suspense, lazy } from "react";
 import { Redirect } from "./components/navigation/Redirect";
@@ -38,6 +39,7 @@ function App() {
 
   return (
     <Providers>
+      <BrandingApplier />
       <BrowserRouter basename={window.baseUrl}>
         <Wrapper>
           {config?.safe_mode ? <SafeAppView /> : <DefaultAppView />}
