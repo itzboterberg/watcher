@@ -46,6 +46,7 @@ import MasksAndZonesView from "@/views/settings/MasksAndZonesView";
 import UsersView from "@/views/settings/UsersView";
 import RolesView from "@/views/settings/RolesView";
 import UiSettingsView from "@/views/settings/UiSettingsView";
+import BrandingSettingsView from "@/views/settings/BrandingSettingsView";
 import ProfilesView from "@/views/settings/ProfilesView";
 import FrigatePlusSettingsView from "@/views/settings/FrigatePlusSettingsView";
 import MediaSyncSettingsView from "@/views/settings/MediaSyncSettingsView";
@@ -307,7 +308,10 @@ const CameraTimestampStyleSettingsPage = createSectionPage(
 const settingsGroups = [
   {
     label: "general",
-    items: [{ key: "uiSettings", component: UiSettingsView }],
+    items: [
+      { key: "uiSettings", component: UiSettingsView },
+      { key: "branding", component: BrandingSettingsView },
+    ],
   },
   {
     label: "globalConfig",

@@ -9,6 +9,7 @@
     "motionTuner": "Motion Tuner - Frigate",
     "object": "Debug - Frigate",
     "general": "UI Settings - Frigate",
+    "branding": "Branding - Frigate",
     "globalConfig": "Global Configuration - Frigate",
     "cameraConfig": "Camera Configuration - Frigate",
     "frigatePlus": "Frigate+ Settings - Frigate",
@@ -53,6 +54,7 @@
     "cameras": "Camera configuration",
     "ui": "UI",
     "uiSettings": "UI settings",
+    "branding": "Branding",
     "profiles": "Profiles",
     "globalDetect": "Object detection",
     "globalRecording": "Recording",
@@ -147,6 +149,28 @@
   "cameraSetting": {
     "camera": "Camera",
     "noCamera": "No Camera"
+  },
+  "branding": {
+    "description": "Customize the application name, logo, and favicon shown across the UI. Leave fields blank to use the defaults.",
+    "appName": {
+      "label": "App name",
+      "desc": "Replaces 'Frigate' in the browser tab title and login screen."
+    },
+    "logoUrl": {
+      "label": "Logo URL",
+      "desc": "Public https URL to an image. Replaces the logo in the sidebar and login screen."
+    },
+    "faviconUrl": {
+      "label": "Favicon URL",
+      "desc": "Public https URL to a favicon image (ico/png/svg)."
+    },
+    "save": "Save",
+    "saving": "Saving...",
+    "reset": "Reset to defaults",
+    "toast": {
+      "success": "Branding updated",
+      "error": "Failed to save branding: {{errorMessage}}"
+    }
   },
   "general": {
     "title": "UI Settings",
